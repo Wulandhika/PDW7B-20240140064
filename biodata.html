@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="biodata.html">Biodata</a>
+        <a href="about.html">Tentang Saya</a>
+        <a href="hobi.html">Hobi</a>
+    </nav>
+
+    <div class="container">
+        <h1>Form Biodata</h1>
+        <form>
+            <label>Nama Lengkap</label>
+            <input type="text" placeholder="Masukkan nama">
+
+            <label>NIM</label>
+            <input type="text" placeholder="Masukkan NIM">
+
+            <label>Email</label>
+            <input type="email" placeholder="email@example.com">
+
+            <label>Jenis Kelamin</label>
+            <div class="radio-group">
+                <input type="radio" name="gender"> Laki-laki
+                <input type="radio" name="gender"> Perempuan
+            </div>
+
+            <label>Program Studi</label>
+            <select>
+                <option>Teknik Informatika</option>
+                <option>Sistem Informasi</option>
+            </select>
+
+            <label>Minat (bisa pilih lebih dari satu)</label>
+            <div class="checkbox-group">
+                <input type="checkbox"> Web Development
+                <input type="checkbox"> Mobile Apps
+                <input type="checkbox"> Data Science
+            </div>
+
+            <label>Alamat</label>
+            <textarea rows="3" placeholder="Tulis alamat Anda"></textarea>
+
+            <div class="button-group">
+                <button type="submit">Kirim</button>
+                <button type="reset">Reset</button>
+            </div>
+        </form>
+        <p class="note">*Form simulasi, data tidak tersimpan</p>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 - Tugas HTML Forms dan Links</p>
+    </footer>
+</body>
+</html>
